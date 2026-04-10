@@ -1,0 +1,30 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Pratik",
+      "role": "Developer"
+    },
+    {
+      "id": "2",
+      "name": "Amit",
+      "role": "QA Engineer"
+    },
+    {
+      "id": "3",
+      "name": "Neha",
+      "role": "Product Owner"
+    },
+    {
+      "id": "4",
+      "name": "Rakesh",
+      "role": "Tester"
+    },
+    {
+      "id": "6NJZGWxDBqw",
+      "name": "Rahul",
+      "role": "Tester"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
